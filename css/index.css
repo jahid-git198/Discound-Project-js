@@ -1,0 +1,58 @@
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    margin: auto;
+    background-color: aqua;
+    height: auto;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+}
+
+.hero h1 {
+    padding: 0;
+    margin: 0;
+}
+
+.hero-chaild {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px;
+    padding: 10px;
+    max-width: 400px;
+    width: 100%;
+}
+
+ .hero-chaild input {
+
+    padding: 10px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+}
+ .hero-chaild  ::placeholder{
+     font-size: 16px;
+     font-weight: 500;
+     color: blueviolet;
+ }
+ .hero-chaild button {
+     width: 100%;
+     padding:10px;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: 600;
+      background-color: blue;
+      color: wheat;
+ }
+ #result {
+     display: flex;
+     justify-content: center;
+     position: relative;
+     margin-top: 40px;
+     font-family: sans-serif;
+     font-size: 25px;
+     font-weight: 600;
+ }
